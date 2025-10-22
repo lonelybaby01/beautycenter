@@ -1,0 +1,170 @@
+.register-page {
+  min-height: 100vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://img.freepik.com/premium-photo/interior-design-modern-hair-salon-with-black-gold-accents_1022970-44660.jpg?w=360');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar {
+  background-color: #1a1a1a;
+  padding: 1.5rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #E4A853;
+  font-size: 1.8rem;
+  font-weight: bold;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+.register-container {
+  max-width: 500px;
+  margin: 3rem auto;
+  padding: 3rem;
+  background: #000000;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+  border: 2px solid #E4A853;
+  position: relative;
+  overflow: hidden;
+}
+
+.register-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #E4A853, #c99645, #E4A853);
+}
+
+.register-container h2 {
+  color: #E4A853;
+  text-align: center;
+  margin-bottom: 2.5rem;
+  font-size: 2.8rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.form-group {
+  margin-bottom: 2rem;
+  position: relative;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.8rem;
+  color: #E4A853;
+  font-size: 1.2rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 1.2rem;
+  border: 2px solid #E4A853;
+  border-radius: 8px;
+  background: #1a1a1a;
+  color: white;
+  font-family: 'Playfair Display', serif;
+  box-sizing: border-box;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+  letter-spacing: 0.5px;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #c99645;
+  background: #1a1a1a;
+  box-shadow: 0 0 15px rgba(228, 168, 83, 0.3);
+  transform: translateY(-2px);
+}
+
+.form-group input::placeholder {
+  color: rgba(255, 255, 255, 0.4);
+  font-style: italic;
+}
+
+.register-button {
+  width: 100%;
+  padding: 1.2rem;
+  background: linear-gradient(45deg, #E4A853, #c99645);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.3rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+  margin-top: 1.5rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.register-button:hover {
+  background: linear-gradient(45deg, #c99645, #E4A853);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(228, 168, 83, 0.4);
+}
+
+.login-link {
+  text-align: center;
+  margin-top: 2rem;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 1.1rem;
+}
+
+.login-link a {
+  color: #E4A853;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.login-link a::after {
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  bottom: -2px;
+  left: 0;
+  background-color: #E4A853;
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+.login-link a:hover::after {
+  transform: scaleX(1);
+}
+
+.login-link a:hover {
+  color: #c99645;
+}
+
+@media (max-width: 600px) {
+  .register-container {
+    margin: 1.5rem;
+    padding: 2rem;
+  }
+  .register-container h2 {
+    font-size: 2.2rem;
+  }
+  .form-group input {
+    padding: 1rem;
+  }
+} 

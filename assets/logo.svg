@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200" height="100" viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg">
+  <path d="M40 30 Q45 20, 50 30 T60 30 M65 30 Q70 20, 75 30 T85 30" fill="none" stroke="#E4A853" stroke-width="2"/>
+  <text x="40" y="50" font-family="serif" font-size="48" fill="#E4A853">HH</text>
+  <text x="40" y="70" font-family="sans-serif" font-size="14" fill="#E4A853">BEAUTY SALON</text>
+</svg> 
